@@ -1,0 +1,285 @@
+---
+
+---
+
+<section id="tienda">
+  <div class="container">
+    <h2>Tienda en Línea</h2>
+    <p class="intro">
+      Encuentra todo lo que necesitas para tu moto y tu seguridad en carretera.
+      Productos de calidad con descuentos especiales para miembros del club.
+    </p>
+
+    <div class="store-categories">
+      <div class="category">
+        <div class="category-image">🪖</div>
+        <h3>Cascos y Protección</h3>
+        <p>Cascos certificados, rodilleras, coderas y protección completa.</p>
+        <button class="btn btn-primary">Ver Productos</button>
+      </div>
+
+      <div class="category">
+        <div class="category-image">🧥</div>
+        <h3>Indumentaria</h3>
+        <p>Chaquetas, guantes, botas y ropa especializada para motociclistas.</p>
+        <button class="btn btn-primary">Ver Productos</button>
+      </div>
+
+      <div class="category">
+        <div class="category-image">🔧</div>
+        <h3>Repuestos y Accesorios</h3>
+        <p>Piezas originales, herramientas y accesorios para tu motocicleta.</p>
+        <button class="btn btn-primary">Ver Productos</button>
+      </div>
+
+      <div class="category">
+        <div class="category-image">🛠️</div>
+        <h3>Kit de Emergencia</h3>
+        <p>Kits completos de primeros auxilios y herramientas para carretera.</p>
+        <button class="btn btn-primary">Ver Productos</button>
+      </div>
+
+      <div class="category">
+        <div class="category-image">📱</div>
+        <h3>Tecnología</h3>
+        <p>Soportes, cámaras, GPS y dispositivos electrónicos para moto.</p>
+        <button class="btn btn-primary">Ver Productos</button>
+      </div>
+
+      <div class="category">
+        <div class="category-image">👕</div>
+        <h3>Merchandising SEMBIÓTICOS</h3>
+        <p>Camisetas, gorras y productos oficiales del club.</p>
+        <button class="btn btn-primary">Ver Productos</button>
+      </div>
+    </div>
+
+    <div class="store-benefits">
+      <h3>Beneficios de Comprar en Nuestra Tienda</h3>
+      <div class="benefits-grid">
+        <div class="benefit">
+          <span class="benefit-icon">✓</span>
+          <p>Envío gratis en compras mayores a $150,000</p>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon">✓</span>
+          <p>Descuentos exclusivos para miembros del club</p>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon">✓</span>
+          <p>Productos certificados y garantizados</p>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon">✓</span>
+          <p>Asesoría personalizada por expertos</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <h3>¿Listo para equiparte?</h3>
+      <p>Visita nuestra tienda completa y encuentra todo lo que necesitas</p>
+      <a href="#contacto" class="btn btn-primary btn-large">Visitar Tienda Completa</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  #tienda {
+    padding: 5rem 2rem;
+    background: linear-gradient(
+      135deg,
+      var(--color-dark) 0%,
+      #424242 100%
+    );
+    color: white;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: white;
+  }
+
+  .intro {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #ddd;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    line-height: 1.6;
+  }
+
+  .store-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .category {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+
+  .category:hover {
+    transform: translateY(-10px);
+    border-color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .category-image {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .category h3 {
+    color: white;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .category p {
+    color: #ccc;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+  }
+
+  .store-benefits {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 3rem;
+    border-radius: 15px;
+    margin-bottom: 3rem;
+  }
+
+  .store-benefits h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: white;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .benefit {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .benefit-icon {
+    background: var(--color-primary);
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+
+  .benefit p {
+    color: #ddd;
+    margin: 0;
+  }
+
+  .cta-section {
+    text-align: center;
+    padding: 3rem;
+    background: linear-gradient(
+      135deg,
+      var(--color-primary) 0%,
+      #b71c1c 100%
+    );
+    border-radius: 15px;
+  }
+
+  .cta-section h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+  }
+
+  .cta-section p {
+    font-size: 1.2rem;
+    color: #eee;
+    margin-bottom: 2rem;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+
+  .btn-primary {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background: #b71c1c;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  }
+
+  .btn-large {
+    padding: 1rem 3rem;
+    font-size: 1.2rem;
+  }
+
+  .cta-section .btn-primary {
+    background: white;
+    color: var(--color-primary);
+  }
+
+  .cta-section .btn-primary:hover {
+    background: var(--color-light);
+    transform: scale(1.05);
+  }
+
+  @media (max-width: 768px) {
+    #tienda {
+      padding: 3rem 1rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+    }
+
+    .store-categories {
+      grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .cta-section {
+      padding: 2rem 1rem;
+    }
+  }
+</style>

@@ -1,0 +1,304 @@
+---
+
+---
+
+<section id="club">
+  <div class="container">
+    <h2>Únete al Club SEMBIÓTICOS</h2>
+    <p class="intro">
+      Somos más que un grupo de moteros, somos una familia unida por la pasión
+      de las dos ruedas y el compromiso de ayudarnos mutuamente.
+    </p>
+
+    <div class="club-features">
+      <div class="feature">
+        <div class="feature-icon">🏍️</div>
+        <h3>Comunidad</h3>
+        <p>
+          Únete a una red de motociclistas comprometidos con la ayuda mutua y
+          el compañerismo en carretera.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">🛡️</div>
+        <h3>Beneficios</h3>
+        <p>
+          Acceso a descuentos en tienda, servicios prioritarios y eventos
+          exclusivos para miembros.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">🤝</div>
+        <h3>Apoyo 24/7</h3>
+        <p>
+          Respaldo en emergencias, asistencia en carretera y red de contactos
+          en toda Colombia.
+        </p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">🎯</div>
+        <h3>Actividades</h3>
+        <p>
+          Rodadas, eventos sociales, capacitaciones de seguridad vial y mucho
+          más.
+        </p>
+      </div>
+    </div>
+
+    <div class="membership-info">
+      <h3>Tipos de Membresía</h3>
+      <div class="membership-cards">
+        <div class="membership-card">
+          <h4>Miembro Básico</h4>
+          <p class="price">Gratuito</p>
+          <ul>
+            <li>Acceso a eventos públicos</li>
+            <li>Red de contactos</li>
+            <li>Información de emergencias</li>
+          </ul>
+          <a href="#contacto" class="btn btn-secondary">Registrarse</a>
+        </div>
+
+        <div class="membership-card featured">
+          <div class="badge">Recomendado</div>
+          <h4>Miembro Activo</h4>
+          <p class="price">$50,000/mes</p>
+          <ul>
+            <li>Todos los beneficios básicos</li>
+            <li>Descuentos en tienda (15%)</li>
+            <li>Asistencia prioritaria</li>
+            <li>Kit de bienvenida</li>
+            <li>Eventos exclusivos</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary">Unirse Ahora</a>
+        </div>
+
+        <div class="membership-card">
+          <h4>Miembro VIP</h4>
+          <p class="price">$100,000/mes</p>
+          <ul>
+            <li>Todos los beneficios activos</li>
+            <li>Descuentos en tienda (25%)</li>
+            <li>Asistencia 24/7 personalizada</li>
+            <li>Merchandising exclusivo</li>
+            <li>Prioridad en rodadas</li>
+          </ul>
+          <a href="#contacto" class="btn btn-secondary">Contactar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  #club {
+    padding: 5rem 2rem;
+    background: linear-gradient(
+      to bottom,
+      var(--color-light) 0%,
+      white 50%,
+      var(--color-light) 100%
+    );
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    color: var(--color-dark);
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .intro {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    line-height: 1.6;
+  }
+
+  .club-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .feature {
+    text-align: center;
+    padding: 2rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .feature:hover {
+    transform: translateY(-5px);
+  }
+
+  .feature-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .feature h3 {
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .feature p {
+    color: #666;
+    line-height: 1.6;
+  }
+
+  .membership-info {
+    margin-top: 4rem;
+  }
+
+  .membership-info > h3 {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--color-dark);
+    margin-bottom: 2rem;
+  }
+
+  .membership-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .membership-card {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform 0.3s ease;
+  }
+
+  .membership-card:hover {
+    transform: scale(1.05);
+  }
+
+  .membership-card.featured {
+    border: 3px solid var(--color-primary);
+    transform: scale(1.05);
+  }
+
+  .membership-card.featured:hover {
+    transform: scale(1.08);
+  }
+
+  .badge {
+    position: absolute;
+    top: -15px;
+    right: 20px;
+    background: var(--color-primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+  }
+
+  .membership-card h4 {
+    color: var(--color-dark);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .price {
+    font-size: 2rem;
+    color: var(--color-primary);
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+
+  .membership-card ul {
+    list-style: none;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+  }
+
+  .membership-card li {
+    padding: 0.5rem 0;
+    color: #666;
+    position: relative;
+    padding-left: 1.5rem;
+  }
+
+  .membership-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--color-primary);
+    font-weight: bold;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background: #b71c1c;
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+  }
+
+  .btn-secondary:hover {
+    background: var(--color-primary);
+    color: white;
+  }
+
+  @media (max-width: 768px) {
+    #club {
+      padding: 3rem 1rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+    }
+
+    .club-features {
+      grid-template-columns: 1fr;
+    }
+
+    .membership-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .membership-card.featured {
+      transform: scale(1);
+    }
+  }
+</style>
