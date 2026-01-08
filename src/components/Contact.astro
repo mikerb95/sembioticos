@@ -1,0 +1,249 @@
+---
+---
+
+<section id="contacto">
+	<div class="container">
+		<h2 class="section-title">Únete a Nuestra Red</h2>
+		<p class="section-subtitle">¿Necesitas ayuda o quieres ser parte del equipo?</p>
+
+		<div class="contact-grid">
+			<div class="contact-info">
+				<h3>Información de Contacto</h3>
+				
+				<div class="info-item">
+					<div class="info-icon">📱</div>
+					<div>
+						<h4>WhatsApp</h4>
+						<p>Canal de emergencias activo 24/7</p>
+					</div>
+				</div>
+
+				<div class="info-item">
+					<div class="info-icon">📡</div>
+					<div>
+						<h4>Zello</h4>
+						<p>Red de comunicación en tiempo real</p>
+					</div>
+				</div>
+
+				<div class="info-item">
+					<div class="info-icon">📍</div>
+					<div>
+						<h4>Sede Principal</h4>
+						<p>Bogotá, Colombia</p>
+					</div>
+				</div>
+
+				<div class="info-item">
+					<div class="info-icon">📘</div>
+					<div>
+						<h4>Redes Sociales</h4>
+						<p>Síguenos en Facebook: @Sembioticos</p>
+					</div>
+				</div>
+
+				<div class="emergency-notice">
+					<h4>🚨 En caso de emergencia</h4>
+					<p>Contacta a nuestros canales de comunicación directa o marca al número de emergencias nacional: <strong>123</strong></p>
+				</div>
+			</div>
+
+			<div class="join-form">
+				<h3>¿Quieres ser parte del equipo?</h3>
+				<p class="form-description">Únete a nuestra red de motociclistas comprometidos con la ayuda mutua.</p>
+				
+				<form>
+					<div class="form-group">
+						<label for="name">Nombre Completo</label>
+						<input type="text" id="name" name="name" required />
+					</div>
+
+					<div class="form-group">
+						<label for="phone">Teléfono</label>
+						<input type="tel" id="phone" name="phone" required />
+					</div>
+
+					<div class="form-group">
+						<label for="city">Ciudad</label>
+						<input type="text" id="city" name="city" required />
+					</div>
+
+					<div class="form-group">
+						<label for="bike">Tipo de Moto</label>
+						<input type="text" id="bike" name="bike" placeholder="Ej: Honda XR 190" />
+					</div>
+
+					<div class="form-group">
+						<label for="message">¿Por qué quieres unirte?</label>
+						<textarea id="message" name="message" rows="4" required></textarea>
+					</div>
+
+					<button type="submit" class="btn-submit">Enviar Solicitud</button>
+				</form>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	#contacto {
+		background: linear-gradient(180deg, var(--color-light) 0%, white 100%);
+	}
+
+	.section-title {
+		text-align: center;
+		font-size: clamp(2rem, 4vw, 3rem);
+		color: var(--color-primary);
+		margin-bottom: 1rem;
+	}
+
+	.section-subtitle {
+		text-align: center;
+		font-size: 1.2rem;
+		color: #666;
+		margin-bottom: 3rem;
+	}
+
+	.contact-grid {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 3rem;
+	}
+
+	.contact-info h3,
+	.join-form h3 {
+		font-size: 1.8rem;
+		color: var(--color-dark);
+		margin-bottom: 2rem;
+	}
+
+	.info-item {
+		display: flex;
+		gap: 1.5rem;
+		margin-bottom: 2rem;
+		padding: 1.5rem;
+		background: white;
+		border-radius: 10px;
+		box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+		transition: all 0.3s ease;
+	}
+
+	.info-item:hover {
+		transform: translateX(10px);
+		box-shadow: 0 5px 15px rgba(211, 47, 47, 0.15);
+	}
+
+	.info-icon {
+		font-size: 2.5rem;
+		flex-shrink: 0;
+	}
+
+	.info-item h4 {
+		font-size: 1.2rem;
+		color: var(--color-primary);
+		margin-bottom: 0.3rem;
+	}
+
+	.info-item p {
+		color: #666;
+		font-size: 1rem;
+	}
+
+	.emergency-notice {
+		background: var(--color-primary);
+		color: white;
+		padding: 2rem;
+		border-radius: 10px;
+		margin-top: 2rem;
+	}
+
+	.emergency-notice h4 {
+		font-size: 1.3rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.emergency-notice p {
+		font-size: 1.05rem;
+		line-height: 1.6;
+	}
+
+	.join-form {
+		background: white;
+		padding: 2.5rem;
+		border-radius: 15px;
+		box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+	}
+
+	.form-description {
+		color: #666;
+		margin-bottom: 2rem;
+		font-size: 1.05rem;
+	}
+
+	.form-group {
+		margin-bottom: 1.5rem;
+	}
+
+	label {
+		display: block;
+		margin-bottom: 0.5rem;
+		color: var(--color-dark);
+		font-weight: 600;
+		font-size: 1rem;
+	}
+
+	input,
+	textarea {
+		width: 100%;
+		padding: 1rem;
+		border: 2px solid #ddd;
+		border-radius: 8px;
+		font-size: 1rem;
+		font-family: inherit;
+		transition: border-color 0.3s ease;
+	}
+
+	input:focus,
+	textarea:focus {
+		outline: none;
+		border-color: var(--color-primary);
+	}
+
+	textarea {
+		resize: vertical;
+	}
+
+	.btn-submit {
+		width: 100%;
+		padding: 1.2rem;
+		background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+		color: white;
+		border: none;
+		border-radius: 50px;
+		font-size: 1.1rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: all 0.3s ease;
+		text-transform: uppercase;
+		letter-spacing: 1px;
+	}
+
+	.btn-submit:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 10px 25px rgba(211, 47, 47, 0.3);
+	}
+
+	@media (max-width: 968px) {
+		.contact-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+</style>
+
+<script>
+	document.querySelector('form')?.addEventListener('submit', (e) => {
+		e.preventDefault();
+		alert('¡Gracias por tu interés! Pronto nos pondremos en contacto contigo.');
+		(e.target as HTMLFormElement).reset();
+	});
+</script>
