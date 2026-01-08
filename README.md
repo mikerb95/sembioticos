@@ -14,12 +14,12 @@ Este proyecto es una landing page desarrollada con Astro para promocionar los se
 
 ## 🚀 Comandos
 
-| Comando                   | Descripción                                      |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Instala las dependencias                         |
-| `npm run dev`             | Inicia el servidor de desarrollo en `localhost:4321` |
-| `npm run build`           | Construye el sitio para producción en `./dist/`  |
-| `npm run preview`         | Vista previa del build antes de desplegar        |
+| Comando           | Descripción                                          |
+| :---------------- | :--------------------------------------------------- |
+| `npm install`     | Instala las dependencias                             |
+| `npm run dev`     | Inicia el servidor de desarrollo en `localhost:4321` |
+| `npm run build`   | Construye el sitio para producción en `./dist/`      |
+| `npm run preview` | Vista previa del build antes de desplegar            |
 
 ## 📁 Estructura del Proyecto
 

@@ -1,118 +1,127 @@
 ---
 const services = [
-	{
-		icon: '🚨',
-		title: 'Accidentes de Tránsito',
-		description: 'Primeros en llegar a la escena para brindar primeros auxilios y señalizar la vía, garantizando la seguridad de todos los involucrados.'
-	},
-	{
-		icon: '🔧',
-		title: 'Varadas Mecánicas',
-		description: 'Apoyo técnico básico para motociclistas que quedan tirados en la vía. Asistencia inmediata para solucionar problemas mecánicos.'
-	},
-	{
-		icon: '📡',
-		title: 'Red de Comunicación',
-		description: 'Canales activos de WhatsApp y Zello para reportar el estado de las vías, retenes, huecos y peligros climáticos en tiempo real.'
-	},
-	{
-		icon: '🏥',
-		title: 'Primeros Respondientes',
-		description: 'Equipo capacitado en primeros auxilios y atención de emergencias, listos para actuar en cualquier situación crítica.'
-	}
+  {
+    icon: "🚨",
+    title: "Accidentes de Tránsito",
+    description:
+      "Primeros en llegar a la escena para brindar primeros auxilios y señalizar la vía, garantizando la seguridad de todos los involucrados.",
+  },
+  {
+    icon: "🔧",
+    title: "Varadas Mecánicas",
+    description:
+      "Apoyo técnico básico para motociclistas que quedan tirados en la vía. Asistencia inmediata para solucionar problemas mecánicos.",
+  },
+  {
+    icon: "📡",
+    title: "Red de Comunicación",
+    description:
+      "Canales activos de WhatsApp y Zello para reportar el estado de las vías, retenes, huecos y peligros climáticos en tiempo real.",
+  },
+  {
+    icon: "🏥",
+    title: "Primeros Respondientes",
+    description:
+      "Equipo capacitado en primeros auxilios y atención de emergencias, listos para actuar en cualquier situación crítica.",
+  },
 ];
 ---
 
 <section id="servicios">
-	<div class="container">
-		<h2 class="section-title">Nuestros Servicios</h2>
-		<p class="section-subtitle">Cobertura 24/7 en las principales rutas de Colombia</p>
-		
-		<div class="services-grid">
-			{services.map(service => (
-				<div class="service-card">
-					<div class="service-icon">{service.icon}</div>
-					<h3>{service.title}</h3>
-					<p>{service.description}</p>
-				</div>
-			))}
-		</div>
-	</div>
+  <div class="container">
+    <h2 class="section-title">Nuestros Servicios</h2>
+    <p class="section-subtitle">
+      Cobertura 24/7 en las principales rutas de Colombia
+    </p>
+
+    <div class="services-grid">
+      {
+        services.map((service) => (
+          <div class="service-card">
+            <div class="service-icon">{service.icon}</div>
+            <h3>{service.title}</h3>
+            <p>{service.description}</p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
 </section>
 
 <style>
-	#servicios {
-		background-color: white;
-	}
+  #servicios {
+    background-color: white;
+  }
 
-	.section-title {
-		text-align: center;
-		font-size: clamp(2rem, 4vw, 3rem);
-		color: var(--color-primary);
-		margin-bottom: 1rem;
-	}
+  .section-title {
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--color-primary);
+    margin-bottom: 1rem;
+  }
 
-	.section-subtitle {
-		text-align: center;
-		font-size: 1.2rem;
-		color: #666;
-		margin-bottom: 3rem;
-	}
+  .section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 3rem;
+  }
 
-	.services-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-		gap: 2rem;
-		margin-top: 3rem;
-	}
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
 
-	.service-card {
-		background: white;
-		padding: 2.5rem;
-		border-radius: 15px;
-		box-shadow: 0 5px 20px rgba(0,0,0,0.1);
-		transition: all 0.3s ease;
-		text-align: center;
-		border: 2px solid transparent;
-	}
+  .service-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+    border: 2px solid transparent;
+  }
 
-	.service-card:hover {
-		transform: translateY(-10px);
-		box-shadow: 0 10px 30px rgba(211, 47, 47, 0.2);
-		border-color: var(--color-primary);
-	}
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(211, 47, 47, 0.2);
+    border-color: var(--color-primary);
+  }
 
-	.service-icon {
-		font-size: 4rem;
-		margin-bottom: 1.5rem;
-		display: inline-block;
-		animation: bounce 2s infinite;
-	}
+  .service-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    animation: bounce 2s infinite;
+  }
 
-	.service-card h3 {
-		font-size: 1.5rem;
-		color: var(--color-dark);
-		margin-bottom: 1rem;
-	}
+  .service-card h3 {
+    font-size: 1.5rem;
+    color: var(--color-dark);
+    margin-bottom: 1rem;
+  }
 
-	.service-card p {
-		color: #555;
-		line-height: 1.8;
-		font-size: 1.05rem;
-	}
+  .service-card p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 1.05rem;
+  }
 
-	@keyframes bounce {
-		0%, 100% {
-			transform: translateY(0);
-		}
-		50% {
-			transform: translateY(-10px);
-		}
-	}
+  @keyframes bounce {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
 
-	@media (max-width: 768px) {
-		.services-grid {
-			grid-template-columns: 1fr;
-		}
-	}
+  @media (max-width: 768px) {
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+  }
 </style>

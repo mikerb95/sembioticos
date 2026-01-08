@@ -1,190 +1,198 @@
 ---
 const cities = [
-	'Bogotá',
-	'Cundinamarca',
-	'Medellín',
-	'Cali',
-	'Barranquilla',
-	'Cartagena',
-	'Bucaramanga',
-	'Pereira',
-	'Armenia',
-	'Manizales',
-	'Villavicencio',
-	'Ibagué'
+  "Bogotá",
+  "Cundinamarca",
+  "Medellín",
+  "Cali",
+  "Barranquilla",
+  "Cartagena",
+  "Bucaramanga",
+  "Pereira",
+  "Armenia",
+  "Manizales",
+  "Villavicencio",
+  "Ibagué",
 ];
 ---
 
 <section id="cobertura">
-	<div class="container">
-		<h2 class="section-title">Cobertura Nacional</h2>
-		<p class="section-subtitle">Presentes en las principales ciudades y rutas de Colombia</p>
+  <div class="container">
+    <h2 class="section-title">Cobertura Nacional</h2>
+    <p class="section-subtitle">
+      Presentes en las principales ciudades y rutas de Colombia
+    </p>
 
-		<div class="coverage-content">
-			<div class="map-placeholder">
-				<div class="map-icon">🗺️</div>
-				<p>Sede Principal: Bogotá, Colombia</p>
-			</div>
+    <div class="coverage-content">
+      <div class="map-placeholder">
+        <div class="map-icon">🗺️</div>
+        <p>Sede Principal: Bogotá, Colombia</p>
+      </div>
 
-			<div class="cities-list">
-				<h3>Seccionales Activas</h3>
-				<div class="cities-grid">
-					{cities.map(city => (
-						<div class="city-badge">
-							<span class="location-icon">📍</span>
-							{city}
-						</div>
-					))}
-				</div>
-			</div>
-		</div>
+      <div class="cities-list">
+        <h3>Seccionales Activas</h3>
+        <div class="cities-grid">
+          {
+            cities.map((city) => (
+              <div class="city-badge">
+                <span class="location-icon">📍</span>
+                {city}
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
 
-		<div class="stats">
-			<div class="stat-card">
-				<div class="stat-number">24/7</div>
-				<div class="stat-label">Disponibilidad</div>
-			</div>
-			<div class="stat-card">
-				<div class="stat-number">100+</div>
-				<div class="stat-label">Miembros Activos</div>
-			</div>
-			<div class="stat-card">
-				<div class="stat-number">12+</div>
-				<div class="stat-label">Ciudades</div>
-			</div>
-		</div>
-	</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-number">24/7</div>
+        <div class="stat-label">Disponibilidad</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">100+</div>
+        <div class="stat-label">Miembros Activos</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">12+</div>
+        <div class="stat-label">Ciudades</div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <style>
-	#cobertura {
-		background: var(--color-dark);
-		color: white;
-	}
+  #cobertura {
+    background: var(--color-dark);
+    color: white;
+  }
 
-	.section-title {
-		text-align: center;
-		font-size: clamp(2rem, 4vw, 3rem);
-		color: var(--color-accent);
-		margin-bottom: 1rem;
-	}
+  .section-title {
+    text-align: center;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+  }
 
-	.section-subtitle {
-		text-align: center;
-		font-size: 1.2rem;
-		color: #ccc;
-		margin-bottom: 3rem;
-	}
+  .section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #ccc;
+    margin-bottom: 3rem;
+  }
 
-	.coverage-content {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-		gap: 3rem;
-		margin-bottom: 4rem;
-	}
+  .coverage-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+  }
 
-	.map-placeholder {
-		background: rgba(255, 255, 255, 0.05);
-		border-radius: 15px;
-		padding: 3rem;
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		justify-content: center;
-		text-align: center;
-		border: 2px dashed rgba(255, 160, 0, 0.3);
-	}
+  .map-placeholder {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 2px dashed rgba(255, 160, 0, 0.3);
+  }
 
-	.map-icon {
-		font-size: 8rem;
-		margin-bottom: 1rem;
-		filter: grayscale(0.3);
-	}
+  .map-icon {
+    font-size: 8rem;
+    margin-bottom: 1rem;
+    filter: grayscale(0.3);
+  }
 
-	.map-placeholder p {
-		font-size: 1.3rem;
-		color: var(--color-accent);
-		font-weight: 600;
-	}
+  .map-placeholder p {
+    font-size: 1.3rem;
+    color: var(--color-accent);
+    font-weight: 600;
+  }
 
-	.cities-list h3 {
-		font-size: 1.8rem;
-		color: var(--color-accent);
-		margin-bottom: 2rem;
-		text-align: center;
-	}
+  .cities-list h3 {
+    font-size: 1.8rem;
+    color: var(--color-accent);
+    margin-bottom: 2rem;
+    text-align: center;
+  }
 
-	.cities-grid {
-		display: grid;
-		grid-template-columns: repeat(2, 1fr);
-		gap: 1rem;
-	}
+  .cities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
 
-	.city-badge {
-		background: rgba(255, 255, 255, 0.1);
-		padding: 1rem 1.5rem;
-		border-radius: 10px;
-		border-left: 3px solid var(--color-accent);
-		transition: all 0.3s ease;
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-	}
+  .city-badge {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    border-left: 3px solid var(--color-accent);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
 
-	.city-badge:hover {
-		background: rgba(255, 160, 0, 0.2);
-		transform: translateX(5px);
-	}
+  .city-badge:hover {
+    background: rgba(255, 160, 0, 0.2);
+    transform: translateX(5px);
+  }
 
-	.location-icon {
-		font-size: 1.2rem;
-	}
+  .location-icon {
+    font-size: 1.2rem;
+  }
 
-	.stats {
-		display: grid;
-		grid-template-columns: repeat(3, 1fr);
-		gap: 2rem;
-		margin-top: 4rem;
-	}
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+  }
 
-	.stat-card {
-		background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
-		padding: 2.5rem;
-		border-radius: 15px;
-		text-align: center;
-		box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-		transition: all 0.3s ease;
-	}
+  .stat-card {
+    background: linear-gradient(
+      135deg,
+      var(--color-primary) 0%,
+      var(--color-accent) 100%
+    );
+    padding: 2.5rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+  }
 
-	.stat-card:hover {
-		transform: scale(1.05);
-	}
+  .stat-card:hover {
+    transform: scale(1.05);
+  }
 
-	.stat-number {
-		font-size: clamp(2.5rem, 4vw, 3.5rem);
-		font-weight: 700;
-		color: white;
-		margin-bottom: 0.5rem;
-	}
+  .stat-number {
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 700;
+    color: white;
+    margin-bottom: 0.5rem;
+  }
 
-	.stat-label {
-		font-size: 1.1rem;
-		color: rgba(255, 255, 255, 0.9);
-		text-transform: uppercase;
-		letter-spacing: 1px;
-	}
+  .stat-label {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
 
-	@media (max-width: 968px) {
-		.coverage-content {
-			grid-template-columns: 1fr;
-		}
+  @media (max-width: 968px) {
+    .coverage-content {
+      grid-template-columns: 1fr;
+    }
 
-		.stats {
-			grid-template-columns: 1fr;
-		}
+    .stats {
+      grid-template-columns: 1fr;
+    }
 
-		.cities-grid {
-			grid-template-columns: 1fr;
-		}
-	}
+    .cities-grid {
+      grid-template-columns: 1fr;
+    }
+  }
 </style>
